@@ -2,7 +2,7 @@ asgiref==3.11.1
 Django==5.2.20
 django-environ==0.13.0
 django-taggit==6.1.0
-djangorestframework==3.18.1
+djangorestframework==3.18.2
 gunicorn==25.1.0
 packaging==26.0
 psycopg2==2.9.11
