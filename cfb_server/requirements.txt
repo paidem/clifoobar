@@ -8,4 +8,4 @@ packaging==26.0
 psycopg2==2.9.11
 pymemcache==4.0.0
 python-memcached==1.62
-sqlparse==0.6.0
+sqlparse==0.6.1
